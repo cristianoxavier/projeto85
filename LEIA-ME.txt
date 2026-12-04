@@ -1,1 +1,11 @@
-Publique os cinco arquivos do aplicativo na raiz de um repositorio GitHub publico. Em Settings > Pages, selecione Deploy from a branch, main, / (root), Save. Abra a URL publicada no Safari, Compartilhar > Adicionar a Tela de Inicio. Abra online uma vez antes de usar offline. Dados locais: exporte backups. O arquivo HTML isolado nao instala o PWA.
+Projeto 85 — aplicativo de treino com perfis locais
+
+Abra o endereço do GitHub Pages no Safari. Compartilhar > Adicionar à Tela de Início.
+Abra online antes de usar offline.
+
+Em Perfis, crie uma rotina do zero ou use Projeto 85 como modelo.
+Cada perfil tem sua própria rotina, meta opcional e histórico. Os perfis não são contas.
+O histórico da versão anterior é migrado no mesmo navegador, sem apagar o original.
+Em Backup, exporte um JSON e guarde-o em Arquivos ou iCloud Drive.
+Restaurar um JSON adiciona perfis sem substituir o que já existe.
+O app não envia registros ao GitHub e não sincroniza entre aparelhos.
