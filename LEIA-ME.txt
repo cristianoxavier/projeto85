@@ -1,11 +1,3 @@
-Projeto 85 — aplicativo de treino com perfis locais
+Projeto 85 kg
 
-Abra o endereço do GitHub Pages no Safari. Compartilhar > Adicionar à Tela de Início.
-Abra online antes de usar offline.
-
-Em Perfis, crie uma rotina do zero ou use Projeto 85 como modelo.
-Cada perfil tem sua própria rotina, meta opcional e histórico. Os perfis não são contas.
-O histórico da versão anterior é migrado no mesmo navegador, sem apagar o original.
-Em Backup, exporte um JSON e guarde-o em Arquivos ou iCloud Drive.
-Restaurar um JSON adiciona perfis sem substituir o que já existe.
-O app não envia registros ao GitHub e não sincroniza entre aparelhos.
+Abra pelo GitHub Pages e adicione à tela de início pelo Safari. Os registros ficam no navegador; exporte backups periodicamente. O app segue a rotina original e o objetivo de 85 kg.
